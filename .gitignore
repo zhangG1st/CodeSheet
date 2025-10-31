@@ -39,3 +39,14 @@
 
 # debug information files
 *.dwo
+<<<<<<< HEAD
+=======
+
+
+# cmakefile
+CMakeLists.txt
+cmake-build-debug/*.*
+**.exe
+**.iml
+.idea
+>>>>>>> 5fba70c (Initial commit)
